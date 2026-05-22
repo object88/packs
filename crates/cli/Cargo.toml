@@ -24,4 +24,4 @@ tracing.workspace = true
 tracing-subscriber = { version = "0.3.23" }
 
 [build-dependencies]
-built = { version = "0.8.0" }
+built = { version = "0.8.1" }
